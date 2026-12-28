@@ -1,0 +1,53 @@
+............FF...........F.......................F......F............... [ 54%]
+.....................F.FF.........F......F..........FF......             [100%]
+================================== FAILURES ===================================
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_dishes.py[0m:73: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_dishes.py[0m:73: assert 500 == 422
+E   assert True is False
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_dishes.py[0m:150: assert True is False
+E   assert 204 == 403
+     +  where 204 = <Response [204]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_staff.py[0m:122: assert 204 == 403
+E   assert True is (0 > 0)
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_staff.py[0m:172: assert True is (0 > 0)
+E   assert True is False
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:110: assert True is False
+E   assert 6 == 10
+     +  where 6 = dish_stock(<conftest.ApiClient object at 0x0000018A4454ECF0>, 33)
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:132: assert 6 == 10
+E   assert 7 == 10
+     +  where 7 = dish_stock(<conftest.ApiClient object at 0x0000018A4454ECF0>, 35)
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:143: assert 7 == 10
+E   assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:234: assert 200 == 403
+E   assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:315: assert 500 == 409
+E   AssertionError: GET /dishes?limit=abc -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:344: AssertionError: GET /dishes?limit=abc -> 500
+E   AssertionError: GET /dishes?limit= -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+[1m[31mC:\Users\HP\.gemini\antigravity\brain\6c9cbad1-9fec-42f7-a58a-bec18aed45e4\scratch\nb_run\stlab04_assignment\test_orders.py[0m:344: AssertionError: GET /dishes?limit= -> 500
+- Generated html report: file:///C:/Users/HP/.gemini/antigravity/brain/6c9cbad1-9fec-42f7-a58a-bec18aed45e4/scratch/nb_run/stlab04_assignment/reports/v1/pytest_report.html -
+=========================== short test summary info ===========================
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_page_or_limit_returns_422[params6-limit]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_page_or_limit_returns_422[params7-limit]
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_zero_stock_dish_has_available_false
+FAILED test_staff.py::TestReq05StaffOnly::test_negative_student_cannot_delete_dish_403
+FAILED test_staff.py::TestReq06CreateDish::test_edge_valid_boundary_values_accepted[changes4]
+FAILED test_orders.py::TestReq09Stock::test_edge_order_exact_remaining_stock_reaches_zero
+FAILED test_orders.py::TestReq09Stock::test_negative_multi_item_out_of_stock_rolls_back_all_dishes
+FAILED test_orders.py::TestReq09Stock::test_negative_second_item_not_found_does_not_deduct_first_dish
+FAILED test_orders.py::TestReq11Cancel::test_negative_other_student_cannot_cancel_order_403
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_empty_body_on_cancelled_order_status_returns_409
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[GET-/dishes?limit=abc-None]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[GET-/dishes?limit=-None]
+12 failed, 120 passed in 6.04s

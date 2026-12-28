@@ -1,0 +1,8 @@
+﻿mutant,bộ test đầy đủ,chỉ kiểm tra status,REQ phát hiện,số test FAIL,lớp assertion phát hiện,test mẫu phát hiện
+M1: available luôn True khi stock = 0,KILLED,SURVIVED,"REQ-03, REQ-06, REQ-09",3,Giá trị (available = stock > 0),test_dishes.py::TestReq03DishDetail::test_edge_zero_stock_dish_has_available_false
+M2: bỏ kiểm tra giá chia hết 1.000,KILLED,SURVIVED,"REQ-06, REQ-07",2,Negative validation (price=1.500),test_staff.py::TestReq06CreateDish::test_negative_invalid_fields_return_422_with_field[changes6-price]
+M3: tính sai line_total (quên nhân quantity),KILLED,SURVIVED,REQ-08,2,"Giá trị tính toán (line_total, total)",test_orders.py::TestReq08CreateOrder::test_positive_create_multi_item_order_computes_totals
+M4: hủy đơn không trả lại tồn kho,KILLED,SURVIVED,REQ-11,3,Trạng thái server (GET stock sau cancel),test_orders.py::TestReq11Cancel::test_positive_owner_cancels_pending_order_and_restores_stock
+M5: DELETE trả 200 thay vì 204,KILLED,KILLED,REQ-07,1,Status code (204 No Content),test_staff.py::TestReq07UpdateDeleteDish::test_positive_delete_dish_returns_204_then_get_404
+M6: khóa tài khoản sau 4 lần sai thay vì 3,KILLED,SURVIVED,REQ-04,1,Edge test khóa tài khoản (SV3 lần 4),test_staff.py::TestReq04Login::test_edge_fourth_attempt_after_three_wrong_is_blocked_429
+M7: bỏ kiểm tra BOLA ở GET /orders/{id},KILLED,SURVIVED,REQ-10,1,Auth / BOLA test (SV2 xem đơn SV1 -> 403),test_orders.py::TestReq10OrderOwnership::test_negative_other_student_cannot_view_order_403

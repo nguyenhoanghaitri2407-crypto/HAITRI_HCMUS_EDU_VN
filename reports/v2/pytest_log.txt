@@ -1,0 +1,4 @@
+........................................................................ [ 54%]
+............................................................             [100%]
+- Generated html report: file:///C:/Users/HP/.gemini/antigravity/brain/6c9cbad1-9fec-42f7-a58a-bec18aed45e4/scratch/nb_run/stlab04_assignment/reports/v2/pytest_report.html -
+132 passed in 4.53s

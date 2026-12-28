@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.local
+server.log
+mutant.log
+canteen_api_mut.py
+.ipynb_checkpoints/
